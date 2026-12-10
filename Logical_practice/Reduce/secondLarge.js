@@ -1,4 +1,4 @@
-// find the second largest using reduce
+// find the second largest odd number using reduce
 let ar = [10,9,8,7,6,5,4,3,2,1]
 let newAr = ar.reduce((acc,curr)=>{
   if(acc.large<curr&&curr%2===0){
