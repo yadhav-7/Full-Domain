@@ -1,4 +1,4 @@
-//Check whether a string is a palindrome using substrings.
+//Check whether a string is a palindrome .
 let str = 'madam'
 let palindrome = true
 let left = 0
