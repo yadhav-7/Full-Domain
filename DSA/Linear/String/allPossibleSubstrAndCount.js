@@ -7,4 +7,4 @@ for(let i = 0 ; i < str.length ; i++){
     console.log(str.slice(i,j))
   }
 }
-console.log(count)
+console.log(count) 
